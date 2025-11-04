@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="game.js" defer></script>
+    <script src="puzzle.js" defer></script>
+  </head>
+<body class="puzzle-bg" style="user-select: none;">
+
+
+<div id="puzzle-piece-1">
+</div>
+
+<div id="puzzle-piece-2">
+</div>
+
+<div id="puzzle-piece-3">
+</div>
+
+<div id="puzzle-piece-4">
+</div>
+
+<div id="puzzle-piece-5">
+
+</div>
+
+<div id="puzzle-piece-6">
+</div>
+
+<div id="puzzle-piece-7">
+</div>
+
+<div id="puzzle-piece-8">
+</div>
+
+<div id="puzzle-piece-9">
+</div>
+
+
+<!-- frame for the puzzle. separate element -->
+
+
+<div class="puzzle-frame" style="user-select: none;">
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+
+
+<!-- putting little arrows here at the end of the dialogues bc 
+ it may be less obvious that there's more information 
+ since the dialogue element is not the sole focus anymore
+ it's just a little box to the side
+ If it's not too much I may put a blinking effect on those arrows
+ so it's the most clear it can be.
+ In fact, i may also put the blinking arrow on every text box/every line
+ so the user is used to it by the time the arrows have more importance.
+ also i should make it a different colour too like light grey or something
+ just so it's more clear-->
+
+<div id="mini-text-box">  
+<p class="puzzle-intro">They got all jumbled in my bag. Sorry. <span class="blink">>></span></p>
+<p class="puzzle-intro hidden">Man, look how perfectly even those pieces are. <span class="blink">>></span></p>
+<p class="puzzle-intro hidden">It's like it was meant to self-destruct. <span class="blink">>></span></p>
+
+<!-- change colour of these two lines below? Important, succinct instructions -->
+<p class="puzzle-intro hidden"><a>(Follow the hints to find out what square each piece goes in.)</a> <span class="blink">>></span></p>
+<p class="puzzle-intro hidden"><a>(Click and drag to move them.)</a> <span class="blink">>></span></p>
+<!-- <p class="puzzle-intro hidden"><a>(Click the pieces *after* they've been placed down in the right spot</a> <span class="blink">>></span></p>
+<p class="puzzle-intro hidden"><a>to rotate them to the right position.)</a> <span class="blink">>></span></p> -->
+
+<p class="puzzle-intro hidden">We need to hurry. <span class="blink">>></span></p>
+
+
+<!-- press the button for more clues -->
+<!-- actually it's a false button -->
+<!-- <button id="hint-button hidden">HINT</button> -->
+
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden"> Green one is the entrance. We can’t go there.</p>
+<p class="puzzle-intro hidden">It’s located somewhere southwest.</p>    
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden"> Huh, red dot...</p>
+<p class="puzzle-intro hidden">I think it's a bit north of the green one.</p>    
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">Okay, blue now.</p>  
+<p class="puzzle-intro hidden">That's definitely right on the midpoint of this whole blasted place.</p>  
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden"> Pink. No idea. Maybe just set that one aside for now.</p>
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden"> Orange, my favourite colour! Well, when you walk into here...</p>
+<p class="puzzle-intro hidden">That station's when you venture to your right. But not too far out.</p>    
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">Is that cyan?</p> 
+<p class="puzzle-intro hidden">I think that's a useless checkpoint in the furthest possible corner. </p> 
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">Purple. I dunno. Next to pink, maybe.</p>
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">On the map, brown's so close to the exit point.</p>
+<p class="puzzle-intro hidden">Not many were ever able to see it.</p>
+<p class="puzzle-intro hidden"> If I could walk through walls, I'd just walk straight ahead from Blue.</p>
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">I heard a lot of crews miss the exit path by just one branch.</p>
+<p class="puzzle-intro hidden">They keep walking forward instead of turning. And unfortunately for them,</p>
+<p class="puzzle-intro hidden">that corner area they end up in,</p>
+<p class="puzzle-intro hidden">it's gotta be *their* spawning grounds.</p>
+<p class="puzzle-intro hidden">Lime is the last thing on their minds.</p>
+<p class="puzzle-intro hidden">Not even a nice lime. Chartreuse or something.</p>
+<p class="puzzle-intro hidden"><b>HINT</b></p>
+<p class="puzzle-intro hidden">Okay just switch those last two ones around until they look right.</p>
+<p class="puzzle-intro hidden">You're done! Wow! Now give me that.</p>
+<p class="puzzle-intro hidden">end</p>
+</div>  
+    
+</body>

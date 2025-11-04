@@ -1,0 +1,435 @@
+/* I don't know about using these ones, they feel cluttered, or maybe unsuited to this format */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&family=Lancelot&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+/* i think this one or monospaced typeface in general may be easier to read */
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap');
+/* after looking at this font below for a while it's kind of eye-strainey */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+/*  I think it's the quotation marks that are really distracting/making it cluttered and don't look good in bigger sizes */
+
+#start-button span {
+position:absolute;
+top:500px;
+left:700px;
+font-size:50px;
+font-family: "EB garamond" 400;
+text-decoration: none;
+color: #FFFFFF;
+ text-shadow: 0px 0px 20px rgba(216, 215, 255, 0.8), 0px 0px 20px blue, 0px 0px 20px blue; 
+} 
+
+#start-button span:hover {
+  color: red;
+  cursor: pointer;
+  
+}
+
+.title-bg{
+  background:url("cover.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.intro-bg{
+  background:url("halftonescreenbgwithguy.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.map-bg{
+  background:url("glovegivemap.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+#mini-text{
+position:absolute;
+top: 570px;
+left:700px;
+text-align: center;
+color: #FFFFFF;
+text-decoration: none;
+font-family: "EB Garamond";
+}
+
+#title-screen{
+  background-image:("cover.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+#text-zero {
+font-family: "VT323";
+font-size: 25px;
+/* position: absolute; */
+}
+
+#text-one {
+font-family: "VT323";
+font-size: 25px;
+/* position: absolute; */
+}
+
+/* this is to highlight the "user input" i guess. like its the "player" speaking but not rlly */
+.text-two a {
+    color: red;
+    cursor: pointer;
+}
+.text-two a:hover {
+color: maroon;
+}
+
+
+#main-text-box {
+border: #f1f1f1;
+border-style: double;
+border-width: 5px;
+text-align:justify;
+font-family: "VT323";
+color: #f1f1f1;
+font-size: 30px;
+ position: fixed;
+  bottom: 40px;                
+  left: 50%;
+  transform: translateX(-50%);
+ /* keep it centered horizontally */
+  width: 50%;                 
+  max-width: 700px;
+  height: 180px;             
+  padding-bottom: 20px;
+  padding-top: 20px;
+  padding-right: 50px;
+  padding-left: 40px;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.8); 
+
+}   
+   
+/* .main-text-box {
+    box-sizing: content-box; 
+    width: 500px;
+    height: 200px;
+} */
+
+
+#main-text-box {
+  /* flex for centering, legibility, etc */
+  display: flex;
+  align-items: center;          
+  justify-content: baseline;   
+    
+}
+
+
+/* for the hidden parts of the dialogue */
+.hidden {
+  display: none;
+}
+
+.dialogue {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+
+
+/* mini text box (in the puzzle section, it's for hints) */
+
+#mini-text-box {
+  /* flex to look organised */
+  display: flex;
+  align-items: center;          
+  justify-content: center;     
+}
+
+#mini-text-box {
+border: #FFFFFF;
+border-style:solid;
+border-width: 5px;
+text-align:left;
+font-family: "vt323";
+color: #FFFFFF;
+font-size: 20px;
+ position: fixed;
+  bottom: 40px;                
+  left: 85%;
+  transform: translateX(-50%);
+ /* keep it centered horizontally */
+  width: 20%;                 
+  max-width: 300px;
+  height: 130px;             
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-right: 50px;
+  padding-left: 40px;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.8); 
+}
+
+/* hint button
+its a fake button
+im just giving an illusion of a button
+the player presses the "button" to get more info
+an action that gives them more agency
+just a touch that may help the sense of immersion */
+.puzzle-intro b {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border: solid;
+    cursor: pointer;
+    color: blue;
+    font-size: 60px;
+    padding: 10px;
+    border-width: 5px;
+}
+
+.puzzle-intro b:hover {
+color: grey;
+border: solid;
+border-width: 5px;
+}
+
+
+
+.blink {
+  animation: blink-animation 1s steps(5, start) infinite;
+}
+@keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+.blink{
+    color: blue;
+
+
+}
+
+/* need flash warning if implementing this */
+.blenk {
+  animation: blink-animation 0.1s steps(5, start) infinite;
+}
+@keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+
+/* this is the puzzle frame
+basically it's a grid
+will the pieces snap to the grid? (no)
+will i have false puzzle pieces? (no) */
+
+.puzzle-frame {
+  display: grid;
+  color: #f1f1f1;
+  grid-template-columns: 200px 200px 200px;
+  grid-template-rows: 200px 200px 200px;
+  background-color: none;
+  padding: 10px;
+  margin-left: 390px;
+  margin-top: 40px;
+  position: fixed;
+}
+/* note: make bg transparent */
+.puzzle-frame div {
+  background-color: rgba(227, 226, 226, 0.8);
+  border: 2px solid blue;
+  border-style:dotted;
+  padding: 10px;
+  text-align: center
+}
+
+.puzzle-intro a{
+  text-shadow: 0px 0px 20px rgba(216, 215, 255, 0.8), 0px 0px 10px blue, 0px 0px 10px blue; 
+  color: rgba(216, 215, 255, 0.8);
+}
+
+/* so now i'm gonna put a shadow behind all of these pieces because it's hard to see them. when theyre
+all bunched together
+ok so it's not working i'm not sure why */
+#puzzle-piece-1 {
+    position: fixed;
+    size: 200px, 200px;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("9.png") 200px, 200px;
+    background-size: cover;
+}
+
+
+#puzzle-piece-2 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: blue;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("8.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-3 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: aqua;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("4.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-4 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: purple;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("7.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-5 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: green;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("2.png") 200px, 200px;
+    background-size: cover;
+  
+}
+
+#puzzle-piece-6 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: yellow;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("1.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-7 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: orange;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("5.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-8 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color:pink;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("6.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-9 {
+    position: fixed;
+    size: 200px, 200px;
+    background-color: cornflowerblue;
+    cursor: grab;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    padding-right: 100px;
+    padding-left: 100px;
+    z-index:1000;
+    background: url("3.png") 200px, 200px;
+    background-size: cover;
+}
+
+#puzzle-piece-9:hover {
+  box-shadow: #2c2c2c 50px 50px,
+}
+
+
+
+.middle-bg{
+  background:url("halftonescreenbg.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+ /* bg is cobblestone or something 
+ because in the "story" they put the pieces on the floor
+  to arrange them 
+  there are no tables down there */
+
+.puzzle-bg{
+  background-image:url("floor.png");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+
+/* fade animation into the puzzle page bc it's a different interface/interaction so 
+we don't want the difference to be jarring
+like a fade from black? maybe. when the page loads in  */
+
+.puzzle-bg {
+  animation: fadeIn 1s linear;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* i also want the background images to fade in but it's just making the 
+text box fade in so idk */
+
+/* the drawing look so random and out of place becaue i didnt have time to cut them out */
+.guy-sprite1 {
+  margin-left: 550px;
+}
